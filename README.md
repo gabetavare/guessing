@@ -1,23 +1,23 @@
-# PythonBooks
+# CodenameEngine
 
-PythonBooks is a showcase of the best free ebooks about Python.
+CodenameEngine is a showcase of the best free ebooks about Python.
 
 Learn Python, discover new fields, and muscle your brain for free !
 
-check it out : http://pythonbooks.revolunet.com
+check it out : http://CodenameEngine.revolunet.com
 
 We also have a javascript version : http://jsbooks.revolunet.com
 
 
 ## HOW TO ADD YOUR PUBLICATION
 
-If you find a nice ebook about Python, feel free to fork PythonBooks and add it in a few steps :
+If you find a nice ebook about Python, feel free to fork CodenameEngine and add it in a few steps :
 
 - Paste the informations into the JSON file.
 - Please include a .png file for the cover : less than 100Ko.
 - Make a pull request.
 
-Alternatively, you can send us an email with book infos : pythonbooks@revolunet.com
+Alternatively, you can send us an email with book infos : CodenameEngine@revolunet.com
 
 Thanks per advance !
 
@@ -37,7 +37,7 @@ Thanks Apple for giving us this opportunity :)
 
 ## Licence
 
-The PythonBooks website is licensed under the MIT license: http://www.opensource.org/licenses/mit-license.php
+The CodenameEngine website is licensed under the MIT license: http://www.opensource.org/licenses/mit-license.php
 
 Each book has his own licence, see book homepage.
 
